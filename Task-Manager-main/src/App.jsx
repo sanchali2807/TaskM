@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 
-const API = "https://taskm-vfpw.onrender.com";
+const API = "https://taskm-vfpw.onrender.com/";
 
 export default function App() {
   const [tasks, setTasks] = useState([]);
